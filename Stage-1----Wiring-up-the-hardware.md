@@ -1,5 +1,5 @@
-##Overview of assembly
-
+##Overview of Hardware assembly
+To wire up the BridgeConnect, EnPower CH4100, PacMon
 ![img_4614](https://cloud.githubusercontent.com/assets/6993565/17075026/becd29f6-50ca-11e6-90ca-eecfd0e6ca71.JPG)
 
 To adopt the EnPower CH4100 - lithium battery charger
