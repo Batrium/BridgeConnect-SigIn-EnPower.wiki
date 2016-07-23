@@ -4,4 +4,4 @@ How to retrofit the PacMon to a EnPower CH4100 charger via the BridgeConnect/Exp
 
 [Stage 2 installing the relevant applications](https://github.com/Batrium/BridgeConnect-SigIn-EnPower/wiki/Stage-2-software-requirements)
 
-[Stage 3 upload and configure the modules](https://github.com/Batrium/BridgeConnect-SigIn-EnPower/wiki)
+[Stage 3 upload and configure the modules](https://github.com/Batrium/BridgeConnect-SigIn-EnPower/wiki/Stage-3---upload-and-configure-BridgeConnect)
